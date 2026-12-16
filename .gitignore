@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+.pytest_cache/
+*.onnx
+*.part
+*.mp4
+*.mov
+/assets/models/
